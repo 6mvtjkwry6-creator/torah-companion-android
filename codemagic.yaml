@@ -9,6 +9,6 @@ workflows:
       java: 17
     scripts:
       - name: Build release bundle
-        script: gradle :app:bundleRelease --no-daemon
+        script: gradle wrapper --gradle-version 8.13 --no-daemon && ./gradlew :app:bundleRelease --no-daemon
     artifacts:
       - app/build/outputs/bundle/release/*.aab
