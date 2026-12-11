@@ -4,11 +4,11 @@ plugins {
 }
 android {
     namespace = "org.torahcompanion.app"
-    compileSdk = 35
+    compileSdk = 36
     defaultConfig {
         applicationId = "com.base6a68c50a8b3531c8a0f73633.app"
         minSdk = 24
-        targetSdk = 35
+        targetSdk = 36
         versionCode = (System.getenv("BUILD_NUMBER") ?: "1").toInt() + 10
         versionName = "1.0"
     }
@@ -36,5 +36,5 @@ dependencies {
     implementation("androidx.core:core-ktx:1.13.1")
     implementation("androidx.appcompat:appcompat:1.7.0")
     implementation("androidx.swiperefreshlayout:swiperefreshlayout:1.1.0")
-    implementation("com.android.billingclient:billing-ktx:7.1.1")
+    implementation("com.android.billingclient:billing-ktx:8.0.0")
 }
