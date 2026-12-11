@@ -4,8 +4,8 @@ workflows:
     max_build_duration: 40
     instance_type: linux_x2
     environment:
-      groups:
-        - torah_android_signing   # CM_KEYSTORE_PATH etc. (set by the user in Codemagic, never by Claude)
+      android_signing:
+        - torah_upload_key
       java: 17
     scripts:
       - name: Build release bundle
