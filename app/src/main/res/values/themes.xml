@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.TC" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">#F7F1E6</item>
+        <item name="android:statusBarColor">#F7F1E6</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
