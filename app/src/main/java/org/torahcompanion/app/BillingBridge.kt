@@ -31,7 +31,7 @@ class BillingBridge(private val activity: Activity, private val reply: (String, 
     private fun loadDetails(done: (ProductDetails?) -> Unit) {
         val p = QueryProductDetailsParams.Product.newBuilder().setProductId(SUB_ID).setProductType(BillingClient.ProductType.SUBS).build()
         client.queryProductDetailsAsync(QueryProductDetailsParams.newBuilder().setProductList(listOf(p)).build()) { _, list ->
-            details = list.firstOrNull(); done(details)
+            details = list.productDetailsList.firstOrNull(); done(details)
         }
     }
 
