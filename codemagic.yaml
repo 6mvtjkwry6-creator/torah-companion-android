@@ -1,0 +1,14 @@
+workflows:
+  torah-android:
+    name: Torah Companion Android (Play)
+    max_build_duration: 40
+    instance_type: linux_x2
+    environment:
+      groups:
+        - torah_android_signing   # CM_KEYSTORE_PATH etc. (set by the user in Codemagic, never by Claude)
+      java: 17
+    scripts:
+      - name: Build release bundle
+        script: gradle :app:bundleRelease --no-daemon
+    artifacts:
+      - app/build/outputs/bundle/release/*.aab
