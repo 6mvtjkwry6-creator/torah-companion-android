@@ -2,7 +2,7 @@ workflows:
   torah-android:
     name: Torah Companion Android (Play)
     max_build_duration: 40
-    instance_type: linux_x2
+    instance_type: mac_mini_m2
     environment:
       android_signing:
         - torah_upload_key
